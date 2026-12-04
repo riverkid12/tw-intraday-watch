@@ -34,3 +34,67 @@
 {"event": "holiday", "time": "01:18:30", "snapshot_date": "20261201", "date": "2026-12-02"}
 {"event": "holiday", "time": "05:35:02", "snapshot_date": "20261202", "date": "2026-12-03"}
 {"event": "holiday", "time": "06:39:45", "snapshot_date": "20261202", "date": "2026-12-03"}
+{"event": "poll_error", "time": "09:02:02", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:02:33", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:04:05", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:04:36", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:05:07", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:05:37", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:07:12", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "stop", "text": "2353 宏碁 跌破失效線 30.8:28.7", "symbol": "2353", "price": 28.7, "time": "09:12:26", "date": "2026-12-04"}
+{"event": "stop", "text": "1815 富喬 跌破失效線 128.5:128", "symbol": "1815", "price": 128.0, "time": "09:16:07", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:22:29", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:30:54", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:31:25", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "stop", "text": "2357 華碩 跌破失效線 964:811", "symbol": "2357", "price": 811.0, "time": "09:36:18", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:43:06", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:51:28", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "09:52:39", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:00:59", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:02:00", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:04:05", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:04:35", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:06:40", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:07:10", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:12:04", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:13:38", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:24:36", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:33:38", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=15)\"))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:34:24", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:35:58", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:49:45", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:55:35", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "10:56:07", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:00:36", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:01:39", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:09:58", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:17:17", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:20:58", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:31:00", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:41:10", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:41:42", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "11:51:20", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:01:15", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:02:19", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=15)\"))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:03:04", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:03:35", "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'mis.twse.com.tw\\', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2357.tw%7Ctse_2353.tw%7Cotc_1815.tw&json=1&", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:05:39", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=15)\"))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:08:33", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:09:51", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=15)\"))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:11:08", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=15)\"))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:12:58", "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=15)\"))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:13:44", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:16:19", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:24:12", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:34:15", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:38:25", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:46:53", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "12:54:27", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "13:00:44", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "13:08:06", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "pre_close", "text": "13:20 準備過關:無", "time": "13:20:00", "date": "2026-12-04"}
+{"event": "poll_error", "time": "13:21:06", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "13:22:21", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "13:23:38", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "poll_error", "time": "13:30:27", "error": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))", "date": "2026-12-04"}
+{"event": "close", "text": "13:30 收盤確認:2357 華碩 沒過 798; 2353 宏碁 沒過 28.3; 1815 富喬 沒過 125.5", "time": "13:32:02", "date": "2026-12-04"}
